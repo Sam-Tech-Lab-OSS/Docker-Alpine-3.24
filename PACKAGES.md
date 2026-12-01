@@ -8,8 +8,8 @@ modifiez pas à la main : il est réécrit au relevé suivant.*
 
 - **Image** : `ghcr.io/sam-tech-lab-oss/alpine-3.24`
 - **Version** : `3.24`
-- **Digest** : `sha256:29145484dbdba702551355110b229848a58e8c397b8aa098b97f92240a7eaa95`
-- **Built / Construite le** : 2026-11-01T08:09:21Z
+- **Digest** : `sha256:d96edca132a50bea2bdf0970f76aa2e51cc04a4057a03287ac79857e27c17a5c`
+- **Built / Construite le** : 2026-12-01T18:05:58Z
 - **Architecture surveyed / Architecture relevée** : `linux/amd64`
 - **Packages / Paquets** : 47
 
@@ -25,12 +25,12 @@ paquets ; seuls les binaires diffèrent.*
 | alpine-baselayout | `3.7.2-r1` |
 | alpine-baselayout-data | `3.7.2-r1` |
 | alpine-keys | `2.6-r0` |
-| alpine-release | `3.24.3-r0` |
-| apk-tools | `3.0.8-r0` |
+| alpine-release | `3.24.4-r0` |
+| apk-tools | `3.0.11-r0` |
 | bash | `5.3.9-r1` |
 | brotli-libs | `1.2.1-r0` |
-| busybox | `1.37.0-r31` |
-| busybox-binsh | `1.37.0-r31` |
+| busybox | `1.37.0-r32` |
+| busybox-binsh | `1.37.0-r32` |
 | c-ares | `1.34.9-r0` |
 | ca-certificates | `20261020-r0` |
 | ca-certificates-bundle | `20261020-r0` |
@@ -41,16 +41,16 @@ paquets ; seuls les binaires diffèrent.*
 | curl | `8.23.0-r0` |
 | findutils | `4.10.0-r1` |
 | jq | `1.8.2-r0` |
-| libapk | `3.0.8-r0` |
+| libapk | `3.0.11-r0` |
 | libattr | `2.5.2-r2` |
 | libbsd | `0.12.2-r0` |
-| libcrypto3 | `3.5.9-r0` |
+| libcrypto3 | `3.5.10-r0` |
 | libcurl | `8.23.0-r0` |
 | libidn2 | `2.3.8-r0` |
 | libmd | `1.2.0-r0` |
 | libncursesw | `6.6_p20260516-r0` |
 | libpsl | `0.21.5-r3` |
-| libssl3 | `3.5.9-r0` |
+| libssl3 | `3.5.10-r0` |
 | libunistring | `1.4.2-r0` |
 | linux-pam | `1.7.1-r2` |
 | musl | `1.2.6-r3` |
@@ -61,10 +61,10 @@ paquets ; seuls les binaires diffèrent.*
 | oniguruma | `6.9.10-r0` |
 | readline | `8.3.3-r1` |
 | scanelf | `1.3.9-r1` |
-| shadow | `4.18.0-r1` |
+| shadow | `4.20.4-r0` |
 | skalibs-libs | `2.15.0.0-r0` |
-| ssl_client | `1.37.0-r31` |
-| tzdata | `2026e-r0` |
+| ssl_client | `1.37.0-r32` |
+| tzdata | `2026f-r0` |
 | utmps-libs | `0.1.3.3-r0` |
-| zlib | `1.3.2-r1` |
-| zstd-libs | `1.5.7-r2` |
+| zlib | `1.4-r0` |
+| zstd-libs | `1.6.0-r1` |
